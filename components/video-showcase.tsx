@@ -56,12 +56,15 @@ export function VideoShowcase() {
               <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-black">
                 {/* Video Player */}
                 <div className="relative aspect-video">
-                  <iframe
-                    src="https://drive.google.com/file/d/1D0lJOX6CvzaPdspGNY5-hxvOtgeTkPrw/preview"
+                  <video
+                    src="/videoDron.mp4"
                     className="w-full h-full"
-                    allow="autoplay"
-                    allowFullScreen
-                  ></iframe>
+                    controls
+                    autoPlay
+                    playsInline
+                  >
+                    Tu navegador no soporta el elemento de video.
+                  </video>
                 </div>
 
                 {/* Close Button */}

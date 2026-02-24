@@ -4,19 +4,19 @@ import { BookingCalendar } from "@/components/booking-calendar"
 import { ContactForm } from "@/components/contact-form"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Wifi, Car, Utensils, Waves, Wind, Thermometer, MapPin, Users, Phone, Mail } from "lucide-react"
+import { Wifi, Car, Utensils, Waves, Wind, Thermometer, MapPin, Users, Phone, Mail, BookOpen } from "lucide-react"
 import { houseData, galleryPhotos } from "@/lib/house-data"
 
 export default function HomePage() {
   const amenityIcons = {
     "WiFi gratuito": Wifi,
-    "Piscina privada": Waves,
+    "Piscina privada y climatizada": Waves,
     "Jardín con barbacoa": Utensils,
     "Cocina completamente equipada": Utensils,
-    "Aire acondicionado": Wind,
+    "Zona de Lectura con Vistas": BookOpen,
     Calefacción: Thermometer,
     "Aparcamiento gratuito": Car,
-    "Vistas al río": MapPin,
+    "Vistas al río y al mar": MapPin,
   }
 
   return (

@@ -58,13 +58,13 @@ export const houseData = {
   whatsapp: "34670809429",
   amenities: [
     "WiFi gratuito",
-    "Piscina privada",
+    "Piscina privada y climatizada",
     "Jardín con barbacoa",
     "Cocina completamente equipada",
-    "Aire acondicionado",
+    "Zona de Lectura con Vistas",
     "Calefacción",
     "Aparcamiento gratuito",
-    "Vistas al río",
+    "Vistas al río y al mar",
   ],
 }
 
